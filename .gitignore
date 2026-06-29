@@ -1,0 +1,13 @@
+# Ignore the virtual environment
+.venv/
+venv/
+env/
+
+# Ignore local datasets and cache
+data/
+*.csv
+*.json
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
